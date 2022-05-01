@@ -1,0 +1,68 @@
+
+***
+
+## Mission 
+Provide innovative technology solutions tailored to the needs of our customers. 
+
+***
+ 
+## Vision 
+To be a team that is recognized for the quality of its services. 
+
+***
+
+## Values
+* Respect
+* Honesty
+* Trust
+* Commitment
+* Empathy
+* Integrity
+* Support
+
+***
+
+## Objectives
+* Complete and submit 100% of the activities by ___. 
+
+
+***
+
+## Back-end team
+* Ariadna Huesca Coronado (team leader)
+* Israel Sánchez Miranda (team leader)
+* Erick Hernández Silva
+* David Rodríguez Fragoso
+* Raúl Youthan Irigoyen Osorio
+* Eduardo Rodríguez López
+* Eduardo Acosta Hernández
+* Claudia Sarahí Armenta Maya
+
+***
+
+## Front-end team
+* Jared Abraham Flores Guarneros (team leader)
+* Rebeca Rojas Pérez
+* Ariadna Jocelyn Guzmán Jiménez
+* Daniel García Barajas
+* Miguel Ángel Pérez López
+* Jorge Chávez Badillo
+* Amy Murakami Tsutsumi
+
+***
+
+## AI team (AWS) 
+* Liam Garay Monroy (team leader)
+* Edna Jacqueline Zavala Ortega
+* Luis Enrique Zamarripa Marín
+* Diego Alejandro Juárez Ruiz
+* Erick Alberto Bustos Cruz
+
+***
+
+## Role definition
+
+***
+
+
+

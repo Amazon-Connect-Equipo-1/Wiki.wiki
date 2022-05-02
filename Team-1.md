@@ -23,8 +23,11 @@ To be a team that is recognized for the quality of its services.
 ***
 
 ## Objectives
-* Complete and submit 100% of the activities by ___. 
-
+* Complete and submit 100% of the activities by June 15th. 
+* Create a system that provides personalized customer service expierence.
+* Recognize voice sentiment to improve the service.
+* Use location to provide extra services.
+* Utilize mobile communication to keep in touch with the client.
 
 ***
 

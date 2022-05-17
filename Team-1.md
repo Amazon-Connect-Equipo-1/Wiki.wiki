@@ -65,7 +65,7 @@ To be a team that is recognized for the quality of its services.
 
 ## Role definition
 * Leaders and Advisers
-> This team is in charge of the Module managers and 
+    - This team is in charge of the Module managers and 
 * Module Managers
 * Programers 
 

@@ -67,14 +67,11 @@ To be a team that is recognized for the quality of its services.
 * Leaders and Advisers
     - This team is in charge of the Module managers and ...
     - Advisers are the Proffesors teaching this course, they help Leaders with the issues that may appear during the Coding phase.
-They are Ariel Ortiz Ramírez
-Alvaro Hernández Quijano
-Víctor 
-Humberto Cárdenas Anaya
-Julio Guillermo Arriaga Blumenkron
-Roberto Martínez Román
+They are Ariel Ortiz Ramírez, Álvaro Hernández Quijano, Víctor Sosa, Humberto Cárdenas Anaya, Julio Guillermo Arriaga Blumenkron, Roberto Martínez Román
 * Module Managers
+    - These are the people in charge of specific functionalities of the project, they manage a small group of people who work on that task.
 * Programers 
+    - This role refers to the people who work on the code together ...
 
 ***
 

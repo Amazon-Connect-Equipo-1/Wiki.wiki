@@ -65,7 +65,14 @@ To be a team that is recognized for the quality of its services.
 
 ## Role definition
 * Leaders and Advisers
-    - This team is in charge of the Module managers and 
+    - This team is in charge of the Module managers and ...
+    - Advisers are the Proffesors teaching this course, they help Leaders with the issues that may appear during the Coding phase.
+They are Ariel Ortiz Ramírez
+Alvaro Hernández Quijano
+Víctor 
+Humberto Cárdenas Anaya
+Julio Guillermo Arriaga Blumenkron
+Roberto Martínez Román
 * Module Managers
 * Programers 
 

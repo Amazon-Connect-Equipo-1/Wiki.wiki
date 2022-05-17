@@ -64,6 +64,9 @@ To be a team that is recognized for the quality of its services.
 ***
 
 ## Role definition
+* Leaders and Advisers
+* Module Managers
+* Programers 
 
 ***
 

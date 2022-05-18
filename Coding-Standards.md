@@ -32,7 +32,103 @@ The header must have the following format:
 
 ## Coding Standard for Javascript
 
-* [link][]
+***
+
+### Nomenclature
+#### General view
+The nomenclature of the code elements must respect the rules established below. Each name must be descriptive to avoid confusion. It is recommended to avoid the use of numbers in the names to facilitate their reading. 
+If necessary, the data type of the variable and whether it is an input or output variable should be specified (see the section on functions).
+It should be noted that the code to be generated as well as its comments must be written in English.
+All the names of the generated programs must be written with the first letter capitalized and all the words together.
+
+![image](https://user-images.githubusercontent.com/58440701/166169225-03fb1cb7-acb9-419a-a173-ad007188f941.png)
+
+#### Variables
+The name of the local variables must be descriptive, understandable and meaningful so that whoever reads it can understand its function and purpose. They must be written in lower case and if the name consists of more than one word, camel case must be used.
+If necessary, the data structure and/or the type of data stored in the variable must be specified.
+
+![image](https://user-images.githubusercontent.com/58440701/166169253-f7f0bad8-c426-4431-aff6-2e83c12ce336.png)
+
+Global variables must be written with their first capital letter preceded by the prefix Global, the rules apply in the same way as local variables.
+
+![image](https://user-images.githubusercontent.com/58440701/166169275-7caa79b1-fce7-41b0-9fce-b60e029c11c5.png)
+
+Constants must be written in uppercase and separated by an underscore, the rules apply in the same way as local variables.
+
+![image](https://user-images.githubusercontent.com/58440701/166169299-4895cc1e-3106-4cd9-a8df-1c4bb37b6ca8.png)
+
+#### Functions
+Functions, as well as variables, must have meaningful, descriptive and understandable names, making the purpose of the function understandable when reading it.
+They must be written in lower case and if more than one word makes up the name, camel case must be used.
+Function parameters must contain the prefix in and, likewise, be meaningful and clear.
+
+![image](https://user-images.githubusercontent.com/58440701/166169327-b71abf51-8ad0-42cd-b7d4-2d8d0636eac9.png)
+
+***
+
+##3 Structure
+All generated codes must have the following structure:
+
+#### Headers
+A block comment to place program information, it must contain the following data:
+* Name of the program.
+* Author or authors.
+* Date of creation.
+* Date of last modification.
+* Brief description of how the program works.
+
+The header must have the following format:
+
+![image](https://user-images.githubusercontent.com/58440701/166169374-4a9aa7ce-f797-453e-adb7-01ec55c61357.png)
+
+#### Importing libraries
+After the header, the imported libraries must be placed in the following order:
+* Imported complete libraries.
+* Individual modules imported from libraries.
+* Individual modules imported from other codes.
+
+It is recommended to sort the libraries by importance or in alphabetical order.
+
+![image](https://user-images.githubusercontent.com/58440701/166169411-1d6518dd-e079-4172-8846-741fda21c00c.png)
+
+#### Code structure
+All generated codes must follow this structure:
+* Headers. 
+* Import of libraries.
+* Declaration of global variables.
+* Methods sorted by importance, sequence or alphabetically.
+* Export of the created methods or functions.
+
+![image](https://user-images.githubusercontent.com/58440701/166169442-94a4ddd8-ac24-4f0d-b8df-46251dbde243.png)
+
+#### Comments
+The code should have brief and concise comments:
+Before the declaration of each method by putting its description, parameters and return values (see example in the code structure section).
+In lines of code that require a brief explanation of what is happening (see example in the code structure section).
+
+***
+
+### Other conventions
+
+#### Use of global variables
+It is recommended not to use global variables unless it is absolutely necessary.
+
+#### Indentation
+The code must have a correct indentation for the classes and functions it contains.
+
+#### Error handling
+Error handling should be foreseen, either through the use of try-catch or through returns of 0 or 1 in the functions in case of errors to facilitate debugging.
+
+#### Code segmentation
+As shown in the previous examples, the code must be segmented, that is, it must be separated with a line break at the end of each specified section, between functions, between classes and between very long pieces of code to improve its readability. 
+
+#### Use of variables
+Avoid using the same variable to store different versions of the same variable, this makes the code more difficult to understand and to review.
+
+#### Function length
+It is recommended to keep functions short with atomic functions to make the code easier to understand. 
+
+***
 
 ## Coding Standard for Python 3.9
 

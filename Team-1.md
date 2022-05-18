@@ -65,13 +65,13 @@ To be a team that is recognized for the quality of its services.
 
 ## Role definition
 * Leaders and Advisers
-    - This team is in charge of the Module managers and ...
+    - This team is in charge of the main work areas of the project and Module Managers.
     - Advisers are the Proffesors teaching this course, they help Leaders with the issues that may appear during the Coding phase.
-They are Ariel Ortiz Ramírez, Álvaro Hernández Quijano, Víctor Sosa, Humberto Cárdenas Anaya, Julio Guillermo Arriaga Blumenkron, Roberto Martínez Román
+They are Ariel Ortiz Ramírez, Álvaro Hernández Quijano, Víctor Adrián Sosa, Humberto Cárdenas Anaya, Julio Guillermo Arriaga Blumenkron, Roberto Martínez Román
 * Module Managers
-    - These are the people in charge of specific functionalities of the project, they manage a small group of people who work on that task.
+    - These are the people in charge of specific functionalities of the project, they manage a small group of people who belong to different work areas and implement that functionality.
 * Programers 
-    - This role refers to the people who work on the code together ...
+    - This role refers to the people who follow instructions from the Leaders, Advisers and Module Managers
 
 ***
 

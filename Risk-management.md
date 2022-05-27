@@ -1,5 +1,5 @@
 ## Risk Matrix
-The risk matrix can be consulted in the following link: [link][].
+The risk matrix can be consulted in the following [link]().
 It indicates the identified risks at the beginning of the proyect and their probability and impact each one would have. Along with this matrix comes the posible contingency or mitigation plan.
 
 ## Risk Register Process

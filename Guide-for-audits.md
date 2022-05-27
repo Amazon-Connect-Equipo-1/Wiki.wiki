@@ -6,6 +6,6 @@ The document dedicated to audits consists of a table with the following columns:
 * Audit date: the date the audit was held.
 * Participants: The name of the people who were present on the audit.
 * Main subject discussed: The topic that was primarily talked about in the audit.
-* Agreements made: the agreements that were stablished after the stakeholders and advisers made coments and questions.
+* Agreements made: the agreements that were stablished after the stakeholders and advisers made comments and questions.
 
 This information is available on [this link]().

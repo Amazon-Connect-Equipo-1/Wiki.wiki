@@ -8,4 +8,4 @@ The document dedicated to audits consists of a table with the following columns:
 * Main subject discussed: The topic that was primarily talked about in the audit.
 * Agreements made: the agreements that were stablished after the stakeholders and advisers made comments and questions.
 
-This information is available on [this link]().
+This information is available on [this link](https://docs.google.com/spreadsheets/d/1O7nk4HfaVzATh_MHVtJMQaI3otxVJ55DiN7WUItDix0/edit?usp=sharing).

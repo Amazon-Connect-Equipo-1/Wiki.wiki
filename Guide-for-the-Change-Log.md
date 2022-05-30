@@ -11,5 +11,5 @@ A spreadsheet was created to identify and keep track of the changes and adjustme
 * Author: the responsible for making the change.
 * Approved by: the leader who approved the change or adjustment.
 
-This document can be found in [this link]().
+This document can be found in [this link](https://docs.google.com/spreadsheets/d/1L9c0qUEkxQ4Xmt0u_2q-rbwnCDKRryi7f5vTyB5aS2E/edit?usp=sharing).
 

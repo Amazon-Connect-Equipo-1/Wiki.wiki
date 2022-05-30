@@ -17,4 +17,4 @@ This phase was divided into functionalities and cross-area groups with someone i
 Once the team considered the project to be complete, all the final documents and adjustements to the repository were made and generated. The final presentation was done with all the participants present, the final product was shown and reviewed and all concers were clarified. This project, along with the documentation was handed to the stakeholders and advisers.
 
 ## Activities
-For a better understanding, the WBS can be consulted [here]().
+For a better understanding, the WBS can be consulted [here](https://drive.google.com/file/d/1I6b3Mx1fuRA7k6RjumgXiqffLFsb7qyv/view?usp=sharing).

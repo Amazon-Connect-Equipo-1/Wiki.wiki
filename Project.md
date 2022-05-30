@@ -1,5 +1,5 @@
 ## Objectives
-The main objectives of the project were agreed and can be consulted in the [General Information]() page
+The main objectives of the project were agreed and can be consulted in the [General Information](https://github.com/Amazon-Connect-Equipo-1/wiki/wiki/General-information) page.
 
 ## Phases
 The project was broken down into phases, which are listed and described bellow.

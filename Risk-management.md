@@ -13,5 +13,5 @@ Everytime a risk appears, it will be analyzed and categorized for better resolut
 
 Risks must be assigned an ID, a clear description of itself, a description of the posibble consequences, a probability value, a level of impact value and a plan for contain and/or  mitigate it. When a risk is contained and/or mitigated, it should be change its status as "inactive" to indicate it no longer poses a theat to the project.
 
-The risk management can be consulted in the Risk Monitoring page. 
+This information is available in [this link](https://docs.google.com/spreadsheets/d/1q9ZYKNxfOoQALko6b5AiL44h7TrcWyqwg1VC-CHPnRs/edit?usp=sharing). 
 

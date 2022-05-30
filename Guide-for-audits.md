@@ -3,7 +3,7 @@ Obtain feedback from the asvisers and stakeholders when reviewing the progress o
 
 ## Guide for registering audits
 The document dedicated to audits consists of a table with the following columns:
-* Audit date: the date the audit was held.
+* Date: the date the audit was held (DD/MM/YYYY).
 * Participants: The name of the people who were present on the audit.
 * Main subject discussed: The topic that was primarily talked about in the audit.
 * Agreements made: the agreements that were stablished after the stakeholders and advisers made comments and questions.

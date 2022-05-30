@@ -13,4 +13,4 @@ A spreadsheet was created to identify and keep track of the risks, the document 
 * Status: whether "Active" or "Inactive", this indicates if the risk has already been mitigated, contained or discarted, or if it still poses a threat to the project.
 * Action plan: a description of the actions to be taken to mitigate of contain the risk so that it does no damage to the project.
 
-This document can be found in [this link.]()
+This document can be found in [this link.](https://docs.google.com/spreadsheets/d/1q9ZYKNxfOoQALko6b5AiL44h7TrcWyqwg1VC-CHPnRs/edit?usp=sharing)

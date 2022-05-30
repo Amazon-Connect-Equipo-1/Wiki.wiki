@@ -16,8 +16,8 @@ This page contains a table with the time data of every department, the columns a
 Page 2
 This page displays the final data calculated from the Page 1, the columns are as follows:
 * Department name: the name of the department.
-* Total estimated time: the total sum of the estimated times for the tasks per department.
-* Total actual time: the total sum of the actual times for the tasks per department.
+* Total estimated time: the total sum of the estimated times for the tasks per department (HH:MM:SS).
+* Total actual time: the total sum of the actual times for the tasks per department (HH:MM:SS).
 
 This information can be found in [this link](https://docs.google.com/spreadsheets/d/1r3vktk0d6yAVp2VArUMrNkdRn-eEzULYAtXQYKcOv-E/edit?usp=sharing).
 

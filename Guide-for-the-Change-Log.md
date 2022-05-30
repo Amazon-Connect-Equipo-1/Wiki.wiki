@@ -7,7 +7,7 @@ A spreadsheet was created to identify and keep track of the changes and adjustme
 * Process/Document/Requirement: the process, document or requirement where the change will be or has been done.
 * Description: a brief and clear description of the change.
 * Justification: an explanation of why the change is necessary.
-* Date: the date the change or adjustment was approved. 
+* Date: the date the change or adjustment was approved (DD/MM/YYYY). 
 * Author: the responsible for making the change.
 * Approved by: the leader who approved the change or adjustment.
 

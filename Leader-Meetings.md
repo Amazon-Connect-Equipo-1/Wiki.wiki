@@ -17,7 +17,7 @@ Keep a record of the meetings between Leaders and have a established procedure t
     * 60% efficiency: most of the topics were discussed and 30 minutes or less were added to the estimated duration.
     * 40% efficiency: half of the topics were covered and 1 hour to 30 minutes were added.
     * 20% efficiency: less than half of the topics were covered and 1 hour to 30 minutes were added.
-    * 0% efficiency: only 1-2 topics were discussed and more than 1 hour was added to the estimated time.
-The meeting members should give feedback about the efficiency and try to be better next time or keep up the good work.
+    * 0% efficiency: only 1-2 topics were discussed and more than 1 hour was added to the estimated time.  
+The meeting members should give feedback about the efficiency and try to be better next time or keep up the good work.  
 
 The mentioned folder can be found on [this link]().

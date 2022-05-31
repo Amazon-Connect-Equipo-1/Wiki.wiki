@@ -11,7 +11,10 @@ An app development using Amazon Connect features such as localization, voice id,
 
 | Person      | Role Title  | Frequency   | Format/Channel | Notes      |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| Rosa        | Title       | Major milestones | High-level timeline progress update in video call | Prefers to see final product |
-| Amazon 1    | Text        | Every third week | High-level timeline progress and milestones update in video call | Final approval on milestones |
-| Amazon 2    | Text        | Every third week | High-level timeline progress and milestones update in video call | Final approval on milestones can provide technical suggestions |
+| Rosa Thomas | Client, AWS Senior Software Development Manager | Major milestones | High-level timeline progress update in video call | Prefers to see final product |
+| Amazon 1    | Client, Amazon Software Development Manager | Every third week | High-level timeline progress and milestones update in video call | Final approval on milestones can provide technical suggestions |
+| Amazon 2    | Client, Amazon Software Development Manager | Every third week | High-level timeline progress and milestones update in video call | Final approval on milestones can provide technical suggestions |
 | Álvaro Hernández | Project Manager | Weekly and daily messages | Weekly personal meetings and daily messages | Can refeer to experts, suggestions about project timeline managemet |
+
+## Communication types
+* 

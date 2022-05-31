@@ -9,4 +9,4 @@ Have a viable plan with assigned times and resources to complete the project tas
 5. Revise the WBS to assign tasks and update it if necessary. 
 6. Agree on a date to review this next iteration.  
 
-The document that contains the iterations is in [this link](). 
+The document that contains the iterations is in [this link](https://docs.google.com/spreadsheets/d/1yBmpTc4Ph5MXQP8sKwtT592fZ8D-1rzaDBuhpPdGFTM/edit?usp=sharing). 

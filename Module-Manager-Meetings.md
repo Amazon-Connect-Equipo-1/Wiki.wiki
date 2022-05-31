@@ -20,4 +20,5 @@ Keep a record of the meetings between Module Managers and have a established pro
     * 0% efficiency: only 1-2 topics were discussed and more than 1 hour was added to the estimated time.   
 
 The meeting members should give feedback about the efficiency and try to be better next time or keep up the good work.  
+
 The mentioned folder can be found on [this link]().

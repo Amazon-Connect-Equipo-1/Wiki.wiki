@@ -26,3 +26,15 @@ Weekly personal meetings with project manager to go over progress, questions and
   * What's in progress
   * Questions about deliverables
 
+### Major milestones video call meeting every third week
+Meetings set up for presentation and delivery of major milestones, 30%, 60% and 90% of project timeline.
+* **Share**
+  * Presentation with the advance percentage and major milestones.
+  * Demonstration of functionalities developed in the period.
+
+* **Meeting format**
+  * Clients introduction
+  * Campus Estado de México group 1 presentation. **(30 min)**
+  * Client feedback
+  * Campus Estado de México group 2 presentation. **(30 min)**
+  * Client feedback

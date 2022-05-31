@@ -11,7 +11,7 @@ An app development using Amazon Connect features such as localization, voice id,
 
 | Person      | Role Title  | Frequency   | Format/Channel | Notes      |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| Rosa        | Title       | Description | Weekly check in video calls and slack messages as needed | Description |
-| Amazon 1    | Text        | Description | Description | Description |
-| Amazon 2    | Text        | Description | Description | Description |
-| Alvaro Hernández | Text        | Description | Description | Description |
+| Rosa        | Title       | Major milestones | High-level timeline and progress update in video call | Prefers to see final product |
+| Amazon 1    | Text        | Every third week | High-level timeline and progress update in video call | Final approval on milestones |
+| Amazon 2    | Text        | Every third week | High-level timeline and progress update in video call | Final approval on milestones can provide technical suggestions |
+| Álvaro Hernández | Project Manager | Weekly and daily messages | Weekly personal meetings and daily messages | Can refeer to to experts, suggestions about project timeline |

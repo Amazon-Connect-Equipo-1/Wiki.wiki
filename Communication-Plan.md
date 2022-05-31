@@ -9,7 +9,7 @@ An app development using Amazon Connect features such as localization, voice id,
 
 ## Stakeholder Information and Communication Preferences
 
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| Syntax      | Role Title | Description | Description | Description |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| Header      | Title       | Description | Description | Description |
+| Paragraph   | Text        | Description | Description | Description |

@@ -9,7 +9,9 @@ An app development using Amazon Connect features such as localization, voice id,
 
 ## Stakeholder Information and Communication Preferences
 
-| Syntax      | Role Title | Description | Description | Description |
+| Person      | Role Title  | Frequency   | Format/Channel | Notes      |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| Header      | Title       | Description | Description | Description |
-| Paragraph   | Text        | Description | Description | Description |
+| Rosa        | Title       | Description | Weekly check in video calls and slack messages as needed | Description |
+| Amazon 1    | Text        | Description | Description | Description |
+| Amazon 2    | Text        | Description | Description | Description |
+| Alvaro Hernández | Text        | Description | Description | Description |

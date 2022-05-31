@@ -10,7 +10,7 @@ Keep a record of the meetings between Leaders and have a established procedure t
     * Non-covered topics: a list of the topics from the Pending Topics that were not covered during the meeting.
     * Agreements: a list of the agreements made during the meeting.
     * Notes: comments about the meeting to be reviewed later.
-3. The meeting minute should be uploated to the folder "Meetings" inside the "Documentation" folder with a name that follows this format: DD_MM_YYYY_Leader_Meeting. (Example: 31_05_2022_Leader_Meeting).
+3. The meeting minute should be uploated to the "Leader Meetings" folder inside the "Meetings" folder in the "Documentation" folder with a name that follows this format: DD_MM_YYYY_Leader_Meeting. (Example: 31_05_2022_Leader_Meeting).
 4. The efficiency of the meeting is measured by the duration of the meeting and the topics covered:   
     * 100% efficiency: all the topics were covered during the estimated time of the meeting.
     * 80% efficiency: all topics were covered but 30 minutes or less were added to the estimated duration.

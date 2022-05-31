@@ -33,7 +33,7 @@ Meetings set up for presentation and delivery of major milestones, 30%, 60% and 
   * Demonstration of functionalities developed in the period.
 
 * **Meeting format**
-  * Clients introduction
+  * Client introduction
   * Campus Estado de México group 1 presentation. **(30 min)**
   * Client feedback
   * Campus Estado de México group 2 presentation. **(30 min)**

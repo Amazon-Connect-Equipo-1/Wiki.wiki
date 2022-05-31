@@ -20,4 +20,4 @@ An app development using Amazon Connect features such as localization, voice id,
 # Weekly check-ins personal meetings
 Weekly personal meetings with project manager to go over progress, questions and project needs
 * Share
-* * Atomic tasks progress
+  * Atomic tasks progress

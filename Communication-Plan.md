@@ -17,7 +17,7 @@ An app development using Amazon Connect features such as localization, voice id,
 | Álvaro Hernández | Project Manager | Weekly and daily messages | Weekly check- ins personal meetings and daily messages | Can refeer to experts, suggestions about project timeline managemet |
 
 ## Communication types
-# Weekly check-ins personal meetings
+### Weekly check-ins personal meetings
 Weekly personal meetings with project manager to go over progress, questions and project needs
 * Share
   * Atomic tasks progress

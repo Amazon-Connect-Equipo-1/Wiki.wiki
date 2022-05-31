@@ -19,5 +19,10 @@ An app development using Amazon Connect features such as localization, voice id,
 ## Communication types
 ### Weekly check-ins personal meetings
 Weekly personal meetings with project manager to go over progress, questions and project needs
-* Share
+* **Share**
   * Atomic tasks progress
+  * Timeline and budget flags
+  * What's been completed
+  * What's in progress
+  * Questions about deliverables
+

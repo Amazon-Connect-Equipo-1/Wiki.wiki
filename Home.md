@@ -7,7 +7,7 @@ The portfolio documents can be consulted in the following links:
     * [Front-end]()
     * [AWS]()
 ## [Individual Defect Log](https://docs.google.com/document/d/1LGeuNhggmQfdisw5VbroF_dqkcuhzkJX-stBCiCbb1E/edit?usp=sharing)
-##[Individual Time Log]()
+## [Individual Time Log]()
 ## [Design Checklist]()
 ## [Code Checklist]()
 ## [Test Design](https://docs.google.com/document/d/1meqDz_95tV37Eic7eFGu81VNDv5aZTqQ/edit?usp=sharing&ouid=115465300553836911822&rtpof=true&sd=true)

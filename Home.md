@@ -2,7 +2,7 @@ This project .....
 The portfolio documents can be consulted in the following links:
 * ## [Software Requirements Specification (SRS)](https://docs.google.com/document/d/129tgtLx6-aNIjSIPJ3VBPdrFF5Ah9z2YSUFzyMKftkM/edit?usp=sharing)
 * ## [Software Design Documentation (SDD)](https://docs.google.com/document/d/1dc2gbhEeKKUSVnnn1PGr9if7LjEFIvlsu1prAgimcgw/edit?usp=sharing)
-* ## Final product and code:    
+* ## Final product and code    
     * [Back end]()
     * [Front-end]()
     * [AWS]()
@@ -14,7 +14,7 @@ The portfolio documents can be consulted in the following links:
 * ## [Test Execution Log](https://docs.google.com/document/d/1meqDz_95tV37Eic7eFGu81VNDv5aZTqQ/edit?usp=sharing&ouid=115465300553836911822&rtpof=true&sd=true)
 * ## [Implanted solution]()
 * ## [Project Plan](https://docs.google.com/document/d/12HEMqK3gtP7a1ZbBv5GVEchHq3UdC9M-51CHNSJqXmI/edit?usp=sharing)
-* ## Presentations:  
+* ## Presentations  
     * [First Presentation]() 
     * [30% Presentation]()
     * [60% Presentation]()

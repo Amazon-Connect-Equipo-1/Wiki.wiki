@@ -1,8 +1,6 @@
 The portfolio documents of this project can be consulted in the following links:  
 * ## [Software Requirements Specification (SRS)](https://docs.google.com/document/d/129tgtLx6-aNIjSIPJ3VBPdrFF5Ah9z2YSUFzyMKftkM/edit?usp=sharing)  
-All the requirements and a brief description are in this document, along with the bussiness goals and the project scopes that arouse them, the requirements are ordered by Funtional and Non-Functional, from most to least important. A detailed decription of the deliverables and success criteria is found after the requirements.  
 * ## [Software Design Documentation (SDD)](https://docs.google.com/document/d/1dc2gbhEeKKUSVnnn1PGr9if7LjEFIvlsu1prAgimcgw/edit?usp=sharing)  
-The software architechture and design specifications are...
 * ## Final product and code    
     * [Back end]()
     * [Front-end]()

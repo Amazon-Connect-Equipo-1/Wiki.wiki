@@ -2,9 +2,9 @@ The portfolio documents of this project can be consulted in the following links:
 * ## [Software Requirements Specification (SRS)](https://docs.google.com/document/d/129tgtLx6-aNIjSIPJ3VBPdrFF5Ah9z2YSUFzyMKftkM/edit?usp=sharing)  
 * ## [Software Design Documentation (SDD)](https://docs.google.com/document/d/1dc2gbhEeKKUSVnnn1PGr9if7LjEFIvlsu1prAgimcgw/edit?usp=sharing)  
 * ## Final product and code    
-    * [Back end]()
-    * [Front-end]()
-    * [AWS]()
+    * [Back end](https://github.com/Amazon-Connect-Equipo-1/Back-end)
+    * [Front-end](https://github.com/Amazon-Connect-Equipo-1/Front-end)
+    * [AWS](https://github.com/Amazon-Connect-Equipo-1/AWS)
 * ## [Individual Defect Log](https://docs.google.com/document/d/1LGeuNhggmQfdisw5VbroF_dqkcuhzkJX-stBCiCbb1E/edit?usp=sharing)
 * ## [Individual Time Log]()
 * ## [Design Checklist]()

@@ -10,7 +10,7 @@ The portfolio documents of this project can be consulted in the following links:
 * ## [Design and Code Checklist](https://docs.google.com/document/d/12tGGVZp1UHr8k7uY7zdvrCD3Qf7bRkzpRyhQI4uO2YY/edit?usp=sharing)
 * ## [Test Design](https://docs.google.com/document/d/1meqDz_95tV37Eic7eFGu81VNDv5aZTqQ/edit?usp=sharing&ouid=115465300553836911822&rtpof=true&sd=true)
 * ## [Test Execution Log](https://docs.google.com/document/d/1meqDz_95tV37Eic7eFGu81VNDv5aZTqQ/edit?usp=sharing&ouid=115465300553836911822&rtpof=true&sd=true)
-* ## [Implanted solution]()
+* ## [Implanted solution](https://docs.google.com/document/d/1SzZU7PQ6MxXFWCcZJhcrt8mUHTLIgX9ckw8QJKIpQc8/edit?usp=sharing)
 * ## [Project Plan](https://docs.google.com/document/d/12HEMqK3gtP7a1ZbBv5GVEchHq3UdC9M-51CHNSJqXmI/edit?usp=sharing)
 * ## Presentations  
     * [First Presentation]() 

@@ -94,3 +94,32 @@ result = transcribe.start_call_analytics_job(
              ]
      ) 
 ```
+The results of the Call Analytics Job will be stored in the following S3:
+
+`s3://transcribe-job-results-group1/JobResults/`
+
+* Send the audio file to Amazon Transcribe to extract a `.vtt` subtitles file.
+
+## 2. Amazon Transcribe Results, Tags, and Relevant Call Information
+
+The S3 route where the job results arrive has a trigger that will be executed on all object creation events and will make a Petition to a Lambda Function:
+
+| **Trigger Name**                     | **Event types** | **Filters**                  | **Destination type** | **Destination**            |
+|--------------------------------------|-----------------|------------------------------|----------------------|----------------------------|
+| 9dbb5db1-c96e-48ba-ab8f-9a7317c7490b | Put             | JobResults/analytics/, .json | Lambda Function      | dynamodb-update-s3-trigger |
+
+The dynamodb-update-s3-trigger Lambda Function will perform the following actions:
+
+### 2.1 Extract Relevant Call Information
+
+The Amazon Transcribe Call Analytics Job provides us with important insights related to every call. The following data is retrieved and processed from the job results: 
+
+| Name                                       | Database Attribute Name         | Description                                                                                                                                                                                                           |
+|--------------------------------------------|---------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Agent Interruptions                        | AgentInterruptions              | The number of times the agent interrupted the customer.                                                                                                                                                               |
+| Customer Interruptions                     | CustomerInterruptions           | The number of times the customer interrupted the agent.                                                                                                                                                               |
+| Non Talktime in Seconds                    | NonTalkTimeSeconds              | Seconds of silence in the call.                                                                                                                                                                                       |
+| Overall Agent Quantitative Sentiment       | OverallAgentSentiment           | Value between [-5,+5] where -5 is extreme negative sentiment, and +5 extreme positive sentiment.                                                                                                                      |
+| Overall Customer Quantitative Sentiment    | OverallCustomerSentiment        | Value between [-5,+5] where -5 is extreme negative sentiment, and +5 extreme positive sentiment.                                                                                                                      |
+| Quantitative Customer Sentiment by Quarter | GraphCustomerSentimentByQuarter | Array of four values between [-5,+5] where -5 is extreme negative sentiment, and +5 extreme positive sentiment, each corresponding every quarter of the call.                                                         |
+| Qualitative Customer Sentiment Percentages | GraphCustomerSentimentOverall   | JSON object with the percentages corresponding to the sentiment values present in all customer interactions during the call. E.g:  ``` {    “POSITIVE”: 30,    “NEGATIVE”: 20,    “MIXED”: 40,    “NEUTRAL”: 10 } ``` |

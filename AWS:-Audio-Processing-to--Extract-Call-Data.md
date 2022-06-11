@@ -51,7 +51,7 @@ Information retrieved
 
 * Register the call in both our MySQL (RDS) database, and in DynamoDB
 
-Into MYSQL ´Calls´ table:
+Into MYSQL `Calls` table:
 
 | **Call**             |
 |----------------------|
@@ -61,7 +61,7 @@ Into MYSQL ´Calls´ table:
 | Disconnect Timestamp |
 | Duration of the call |
 
-Into DynamoDB ´Recordings´ table:
+Into DynamoDB `Recordings` table:
 
 | **Recording**        |
 |----------------------|
@@ -74,7 +74,8 @@ Into DynamoDB ´Recordings´ table:
 
 * Send the audio file to Amazon Transcribe to perform a call Analytics Job
 
-´´´result = transcribe.start_call_analytics_job(
+```
+result = transcribe.start_call_analytics_job(
              CallAnalyticsJobName=job_name,
              Media={
                 'MediaFileUri': job_uri
@@ -91,4 +92,5 @@ Into DynamoDB ´Recordings´ table:
                     'ParticipantRole': 'CUSTOMER'
                 }
              ]
-     )´´´
+     ) 
+```

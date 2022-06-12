@@ -147,3 +147,29 @@ Part of the tags are generated using Transcribe Call Analytics Categories. Categ
 | 3rd-party-services     | The user asked for third party services                                | Transcript match when the speaker was either. Specific vocabulary and phrases to search for: <ul><li>service</li><li>services</li><li>police</li><li>oxxo</li><li>taxi</li><li>uber</li><li>uber eats</li></ul>                                                              |
 | transfer               | Calls related to making transfers.                                     | Transcript match when the speaker was either. Specific vocabulary and phrases to search for: <ul><li>transfer</li><li>transferring</li></ul>                                                                                    |
 | a-entire-call-negative | The agent sentiment was negative during the whole call.                | Detects when the sentiment is negative during the entire call when the speaker was an agent.                                                                                                        |
+
+#### 2.2.2 Sentiment Tags
+
+Non-Transcribe-generated tags are processed using a script that analyzes the transcript of a call searching for certain characteristics. The script uses the user interaction as an unit, being the 100% all customer interactions during the call. Every interaction is assigned a sentiment value restricted to POSITIVE, NEGATIVE, NEUTRAL and MIXED. Nevertheless, all sentiment tags focus on the POSITIVE and NEGATIVE sentiment data because they are most relevant for management decisions. 
+
+| **Tag name**           | **Description**                                                                                       | **Rules**                                                                                                                                                                                  |
+|------------------------|-------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| c-entire-call-negative | The client sentiment was negative during the whole call.                                              | The predominant sentiment during the first and second half of the customer interactions was NEGATIVE.                                                                                      |
+| c-entire-call-positive | The client sentiment was positive during the whole call.                                              | The predominant sentiment during the first and second half of the customer interactions was POSITIVE.                                                                                      |
+| c-negative-to-positive | The client sentiment changed from negative to positive between the first and second half of the call. | The predominant sentiment during the first half of the customer interactions was NEGATIVE, but the predominant sentiment during the second half of the customer interactions was POSITIVE. |
+| c-positive-to-negative | The client sentiment changed from positive to negative between the first and second half of the call. | The predominant sentiment during the first half of the customer interactions was POSITIVE, but the predominant sentiment during the second half of the customer interactions was NEGATIVE. |
+| ended-positive         | The client sentiment changed from neutral to positive between the first and second half of the call.  | There was no predominant POSITIVE or NEGATIVE sentiment during the first half of the call, but the predominant sentiment during the second half of the customer interactions was POSITIVE. |
+| ended-negative         | The client sentiment changed from neutral to negative between the first and second half of the call.  | There was no predominant POSITIVE or NEGATIVE sentiment during the first half of the call, but the predominant sentiment during the second half of the customer interactions was NEGATIVE  |
+
+#### 2.2.3 Problem Solved Tags
+
+Problem solved tags extract the information provided during the end-of-the-call survey.
+
+| **Tag name**       | **Description**                                | **Rules**                                                                   |
+|--------------------|------------------------------------------------|-----------------------------------------------------------------------------|
+| problem-solved     | The call solved the customer’s problem.        | The customer indicated that his/her problem was solved during the call.     |
+| problem-not-solved | The call did not solve the customer’s problem. | The customer indicated that his/her problem was not solved during the call. |
+
+### 2.3 Upload Tags and Call information to the Database
+
+The last step is updating the corresponding entry with the new call information in DynamoDB. 

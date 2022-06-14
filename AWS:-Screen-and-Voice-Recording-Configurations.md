@@ -10,7 +10,8 @@ One of the main requirements from Amazon is to record the agent’s screen and t
 
 The flow of this functionality, from our application using Amazon Connect, to the final video stored is as follows:
 
-![](https://drive.google.com/file/d/1rjVfHHlUJxnGRzLfqK_FVJ56DXCtWWAs/view?usp=sharing)
+![](https://final-recordings.s3.us-west-2.amazonaws.com/wiki/screen-recording-doc/diagram.png
+)
 
 There are 4 main steps to this requirement:
 

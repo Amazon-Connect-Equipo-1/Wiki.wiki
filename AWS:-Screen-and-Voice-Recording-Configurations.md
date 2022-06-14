@@ -104,8 +104,74 @@ With this MP4 file, we’re ready to send a PUT request using the link generated
 
 The recording is stored on an S3 bucket called screen-raw-recordings, under the videos/ folder:
 
-IMAGE
+![](https://final-recordings.s3.us-west-2.amazonaws.com/wiki/screen-recording-doc/screen-raw.png)
 
-##2. Record the call audio
+## 2. Record the call audio
 Getting the call’s audio is very simple. Fortunately, Amazon Connect already has this functionality, so all we do is setup the necessary block in our Connect Flow. The complex part comes after that, because we send the call recording to the Contact Lens and Transcribe services so that it gets processed (censor personal data, transcribe the call, get the sentiment, get call tags, etc). To learn how our Connect Flow, Contact Lens and Transcribe work on our project, please refer to the following documentation files:
 
+Link to AWS: Bankonnect Amazon Connect Instance
+
+Link to AWS: Audio Processing to Extact Call Data
+
+Once that process is done, we have the processed audio file on the same S3 bucket, _screen-raw-recordings_, under the _audios/_ folder:
+
+![](https://final-recordings.s3.us-west-2.amazonaws.com/wiki/screen-recording-doc/screen-raw2.png)
+
+## 3. Merge the two media tracks onto a single file and get a thumbnail for the video
+
+Now that we have both the video and audio files on their respective folders of the S3 bucket, it is time to merge them. To do this, we use a Lambda function called _join-video-audio_.
+
+To merge the media tracks, we use a different AWS service called MediaConvert. This service is used for streaming of different media. It has the ability to create a single file out of different media sources. To understand how MediaConvert works, we must understand Jobs. A Job is a JSON file that indicates to MediaConvert what needs to be done, how it will be done, where to get the inputs from, where to place the output, etc. It is the recipe for our output.
+
+In our case, we always want the same thing to happen to our tracks, to get merged. The only thing that changes from Job to Job is the name of the inputs. What we did was leave the Job the same for all the videos, except that we only modify the name of the inputs in our Lambda function so that the correct files get merged:
+
+```
+# Update the job settings with the source video from the S3 event and destination
+# paths for converted videos
+jobSettings['Inputs'][0]['FileInput'] = 's3://'+ s3_bucket_origin + '/' + key_s3_object_video
+
+jobSettings['Inputs'][0]['AudioSelectors']['Audio Selector 1']['ExternalAudioFileInput'] = 's3://'+ s3_bucket_origin + '/' + key_audio_s3_object
+```
+
+It is important to note that we aren’t only processing the final video, we also tell MediaConvert to generate a thumbnail for the video. This thumbnail is generated using the 30th frame of the video. We tell it to do 2 captures because MediaConvert always captures the first frame of the video by default, but this capture isn’t available to us unless we store another thumbnail, so we must tell it to capture another frame. The configuration for that is as follows:
+
+```
+"CodecSettings": {
+  "Codec": "FRAME_CAPTURE",
+  "FrameCaptureSettings": {
+    "FramerateNumerator": 30,
+    "FramerateDenominator": 30,
+    "MaxCaptures": 2
+  }
+}
+```
+
+Once done, we create the MediaConvert Job through the Lambda function and shortly after, we will have a single MP4 file and its thumbnail on the final S3 bucket called _final-recordings_. The video is stored on the _videos/_ folder, and the thumbnail is stored on the _thumbnails/_ folder:
+
+![](https://final-recordings.s3.us-west-2.amazonaws.com/wiki/screen-recording-doc/final-videos.png)
+
+![](https://final-recordings.s3.us-west-2.amazonaws.com/wiki/screen-recording-doc/final-thumb.png)
+
+## 4. Store this file for retrieval on our application
+
+The last thing that the _join-video-audio_ Lambda does is create a record on DynamoDB with the final video and its thumbnail. This is important because our Backend has a service where they gather all the videos so that our Frontend can display them. This is done through DynamoDB, so we must have every video link stored there.
+
+What the Frontend does is use the video link from our S3 bucket to display it in our application. For this to be possible, it is important to note that the S3 bucket needs to be completely public, as well as have the following policy to allow retrieval of the video:
+
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "PublicReadGetObject",
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::final-recordings/*"
+        }
+    ]
+}
+```
+With these configurations, there will be no issue displaying the video on our application.
+
+This is everything that needs to be done for the screen and voice recordings. We’ve covered from when we’re getting the media tracks, all the way to storing the final video for it to be displayed on our application.

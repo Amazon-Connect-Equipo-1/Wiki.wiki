@@ -16,7 +16,7 @@ The portfolio documents of this project can be consulted in the following links:
 * ## [Implanted solution](https://docs.google.com/document/d/1SzZU7PQ6MxXFWCcZJhcrt8mUHTLIgX9ckw8QJKIpQc8/edit?usp=sharing)
 * ## [Project Plan](https://docs.google.com/document/d/12HEMqK3gtP7a1ZbBv5GVEchHq3UdC9M-51CHNSJqXmI/edit?usp=sharing)
 * ## Presentations  
-    * [First Presentation]() 
+    * [First Presentation](https://docs.google.com/presentation/d/1qgVQD0EdXfGvGFf4uMpydnM7eQjRDVn2LZTlQFR01cY/edit?usp=sharing) 
     * [30% Presentation](https://www.canva.com/design/DAE6fbOBNtY/MmADdMRVqXExiUaEE3mO0g/edit?utm_content=DAE6fbOBNtY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
     * [60% Presentation](https://www.canva.com/design/DAE_y-cd0FY/Fa3e6sUkvRs-YMBPICWBwA/edit?utm_content=DAE_y-cd0FY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
     * [90% Presentation](https://www.canva.com/design/DAFBoZGSbFs/LMqDCyIQoFI9m9zd011I8w/edit?utm_content=DAFBoZGSbFs&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)

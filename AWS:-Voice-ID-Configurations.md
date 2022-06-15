@@ -1,5 +1,7 @@
 _Author: Diego Alejandro Juárez Ruiz_
-_Created: 30/05/2022			_
+
+_Created: 30/05/2022_
+
 _Last edited: 4/06/2022_
 
 # Bankonnect Voice ID Documentation

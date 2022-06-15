@@ -1,5 +1,5 @@
 The portfolio documents of this project can be consulted in the following links:  
-* ## [Software Requirements Specification (SRS)](https://docs.google.com/document/d/129tgtLx6-aNIjSIPJ3VBPdrFF5Ah9z2YSUFzyMKftkM/edit?usp=sharing){:target="_blank"}  
+* ## [Software Requirements Specification (SRS)](https://docs.google.com/document/d/129tgtLx6-aNIjSIPJ3VBPdrFF5Ah9z2YSUFzyMKftkM/edit?usp=sharing target="_blank")  
 * ## [Software Design Documentation (SDD)](https://docs.google.com/document/d/1dc2gbhEeKKUSVnnn1PGr9if7LjEFIvlsu1prAgimcgw/edit?usp=sharing)  
 * ## Final product and code    
     * [Back end](https://github.com/Amazon-Connect-Equipo-1/Back-end)

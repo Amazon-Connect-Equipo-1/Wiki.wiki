@@ -14,7 +14,7 @@ Steps to build and set Voice ID in your Amazon Connect instance:
 
 _(Note: When creating the Lambda functions, it is necessary to install the library pymysql, this can be done in the AWS Cloud 9 service. Using a virtual environment you can install the package and zip it following the next tutorials: _
 
-_For more information and a complete tutorial on how to use the virtual environment go here: _
+_For more information and a complete tutorial on how to use the virtual environment go here:_
 
 Link to AWS Python
 

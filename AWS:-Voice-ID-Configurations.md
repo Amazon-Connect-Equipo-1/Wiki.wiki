@@ -12,7 +12,7 @@ The process to be authenticated is to enroll in voice id via the agent, speak th
 
 Steps to build and set Voice ID in your Amazon Connect instance:
 
-_(Note: When creating the Lambda functions, it is necessary to install the library pymysql, this can be done in the AWS Cloud 9 service. Using a virtual environment you can install the package and zip it following the next tutorials: _
+_(Note: When creating the Lambda functions, it is necessary to install the library pymysql, this can be done in the AWS Cloud 9 service. Using a virtual environment you can install the package and zip it following the next tutorials:_
 
 _For more information and a complete tutorial on how to use the virtual environment go here:_
 
@@ -126,7 +126,7 @@ What the funcion does is check the given pin with the id of the user. If the pin
 
 ![](https://final-recordings.s3.us-west-2.amazonaws.com/wiki/voice-id/voice-id17.jpg)
 
-####5.5.1 Define the value as a user-defined type and name it. Then take that attribute from an external source and receive it with the variable “boolAuth” that the code uses to return it. 
+#### 5.5.1 Define the value as a user-defined type and name it. Then take that attribute from an external source and receive it with the variable “boolAuth” that the code uses to return it. 
 
 ### 5.6 We can now know if the user was authenticated by calling the attribute in a “Play Prompt” block. We just need to add the syntax:
 

@@ -65,13 +65,13 @@ _(Note: To use Lambda function in Amazon Connect it is necessary to add them to 
 
 The next step is to create and configure the “Set Voice ID” block.This block is the one that indicates the system to use the voice of the caller and gives the settings to configure the authentication threshold and response time.It is found in the “Set” session in the Amazon connect contact flow configuration. 
 
-IMG7
+![](https://final-recordings.s3.us-west-2.amazonaws.com/wiki/voice-id/voice-id7.jpg)
 
-IMG8
+![](https://final-recordings.s3.us-west-2.amazonaws.com/wiki/voice-id/voice-id8.jpg)
 
 ### 3.1 For our project we include the streaming of all the audio that the caller makes to authenticate with Voice ID. 
 
-IMG9
+![](https://final-recordings.s3.us-west-2.amazonaws.com/wiki/voice-id/voice-id9.jpg)
 
 ### 3.2 We set the threshold at 90% because it is important to have a good acceptance of the client's voice. Additionally, the time to respond was set to 10 seconds as the minimum to talk. 
 
@@ -79,33 +79,34 @@ IMG9
 
 ### 4.1 To authenticate the client, the “Store contact attributes” block is used to store the input that the user says. 
 
-IMG10
+![](https://final-recordings.s3.us-west-2.amazonaws.com/wiki/voice-id/voice-id10.jpg)
+
 
 #### 4.1.1 This is used when you ask the client to talk, so he is authenticated. In the settings section, we set the maximum number of digits to 20 and timeout before talk to 16 seconds.
 
 ### 4.2 The next step is to include the “Check Voice ID” block, it will check the input stored and give a result. If the stored input matches a voice id entry, it will return “Authenticated”. If the system can’t find a match with an id it will return “Not enrolled”. If the system does not recognize the voice for the id used, it will return “Not Authenticated”. If the system has an error, maybe because the input was not stored, the system will return “Error”. Finally if the client decides to opt out of the Voice id program, the system will return “Opted out” so he is not prompted the options to enroll again. 
 
-IMG11
+![](https://final-recordings.s3.us-west-2.amazonaws.com/wiki/voice-id/voice-id11.jpg)
 
 ## 5. Pin authentication to be enrolled in Voice Id
 
 ### 5.1 If the system returns a “Not enrolled” or “Not Authenticated” value, the flow will take the user to a prompt where he will be asked if he wants to be authenticated with his client's  BBVA pin. If he says “No”, the user will be taken directly to the agent, but the agent will need to authenticate it manually. If it says “Yes” he will be asked to digit his pin. The pin will be stored and encrypted in a “Get contact attributes” block. If none of those options were selected, the system will get back to the option selector block until the client inputs a correct character. 
 
-IMG12
+![](https://final-recordings.s3.us-west-2.amazonaws.com/wiki/voice-id/voice-id12.jpg)
 
 The complete process of the pin authentication is the next:
 
-IMG13
+![](https://final-recordings.s3.us-west-2.amazonaws.com/wiki/voice-id/voice-id13.jpg)
 
 ### 5.2 Add a block called “store customer input”. This block is where the client will digit his pin. 
 
-IMG14
+![](https://final-recordings.s3.us-west-2.amazonaws.com/wiki/voice-id/voice-id14.jpg)
 
 #### 5.2.1 Inside that block set the prompt to tell the customer to enter his pin. Configure the customer input with 4 maximum digits (depending on the length of the pin) and the seconds before timeout.
 
 ### 5.3 Add a “set contact attributes” block which will store the digital encrypted pin. 
 
-IMG15
+![](https://final-recordings.s3.us-west-2.amazonaws.com/wiki/voice-id/voice-id15.jpg)
 
 #### 5.3.1 The first section is to tell the system how to store the value and the second section is to tell the system where to obtain it.
 
@@ -115,13 +116,13 @@ IMG15
 
 What the funcion does is check the given pin with the id of the user. If the pin matches the id, the system will prompt the agent as someone authenticated and return an “Authenticated” value. If it does not match, it will return a “Not Authenticated” value. This value will be returned as a variable named: boolAuth in JSON format. 
 
-IMG16
+![](https://final-recordings.s3.us-west-2.amazonaws.com/wiki/voice-id/voice-id16.jpg)
 
 #### 5.4.1 To give the pin to the lambda function we need to add an input parameter. Use the name that we give the value one step before. 
 
 ### 5.5 The last step is to store the value that lambda function returns. We store it in a “Set contact attributes” block. 
 
-IMG17
+![](https://final-recordings.s3.us-west-2.amazonaws.com/wiki/voice-id/voice-id17.jpg)
 
 ####5.5.1 Define the value as a user-defined type and name it. Then take that attribute from an external source and receive it with the variable “boolAuth” that the code uses to return it. 
 
@@ -129,7 +130,7 @@ IMG17
 
 `$.Attribute.["Name of variable"]`
 
-IMG18
+![](https://final-recordings.s3.us-west-2.amazonaws.com/wiki/voice-id/voice-id18.jpg)
 
 ## Confirmation of authentication
 

@@ -63,6 +63,27 @@ To be a team that is recognized for the quality of its services.
 
 ***
 
+## Documentation team 
+* Ariadna Huesca Coronado (team leader)
+* Claudia Sarahí Armenta Maya (team leader)
+* Eduardo Acosta Hernández (team leader)
+* Raúl Youthan Irigoyen Osorio
+* Eduardo Rodríguez López
+* Ariadna Jocelyn Guzmán Jiménez
+* Jorge Chávez Badillo
+* Rebeca Rojas Pérez
+* Amy Murakami Tsutsumi
+
+***
+
+## Wiki team 
+* Rebeca Rojas Pérez (team leader) 
+* Eduardo Acosta Hernández
+* Ariadna Huesca Coronado
+* Amy Murakami Tsutsumi
+
+***
+
 ## Role definition
 * Leaders and Advisers
     - This team is in charge of the main work areas of the project and Module Managers.

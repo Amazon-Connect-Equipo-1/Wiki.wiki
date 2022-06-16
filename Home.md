@@ -20,5 +20,5 @@ The portfolio documents of this project can be consulted in the following links:
     * [30% Presentation](https://www.canva.com/design/DAE6fbOBNtY/MmADdMRVqXExiUaEE3mO0g/edit?utm_content=DAE6fbOBNtY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
     * [60% Presentation](https://www.canva.com/design/DAE_y-cd0FY/Fa3e6sUkvRs-YMBPICWBwA/edit?utm_content=DAE_y-cd0FY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
     * [90% Presentation](https://www.canva.com/design/DAFBoZGSbFs/LMqDCyIQoFI9m9zd011I8w/edit?utm_content=DAFBoZGSbFs&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
-    * [Final Presentation](https://www.canva.com/design/DAFDIq4JW3c/M4BqKQd1B4s5_a_q8aenhQ/edit?utm_content=DAFDIq4JW3c&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+    * [Final Presentation]()
 

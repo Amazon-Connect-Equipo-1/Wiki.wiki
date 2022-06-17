@@ -2,6 +2,7 @@ The portfolio documents of this project can be consulted in the following links:
 
 * ## [Software Requirements Specification (SRS)](https://docs.google.com/document/d/129tgtLx6-aNIjSIPJ3VBPdrFF5Ah9z2YSUFzyMKftkM/edit?usp=sharing)  
 * ## [Software Design Documentation (SDD)](https://docs.google.com/document/d/1dc2gbhEeKKUSVnnn1PGr9if7LjEFIvlsu1prAgimcgw/edit?usp=sharing)  
+* ## [Work Breakdown Structure](https://drive.google.com/file/d/12Smhapa_a3ICkgNYLnwAiTyxDxRXrZfL/view?usp=sharing)
 * ## Final product and code    
     * [Back end](https://github.com/Amazon-Connect-Equipo-1/Back-end)
     * [Front-end](https://github.com/Amazon-Connect-Equipo-1/Front-end)
@@ -10,7 +11,7 @@ The portfolio documents of this project can be consulted in the following links:
 * ## [Individual Time Log](https://docs.google.com/spreadsheets/d/1wjZ3lIoZmQiFU2DFv3AzoVNLkxHFr-dKMtF0VrLLjQY/edit?usp=sharing)
 * ## [Design and Code Checklist](https://docs.google.com/document/d/12tGGVZp1UHr8k7uY7zdvrCD3Qf7bRkzpRyhQI4uO2YY/edit?usp=sharing)
 * ## [Test Design](https://docs.google.com/document/d/1meqDz_95tV37Eic7eFGu81VNDv5aZTqQ/edit?usp=sharing&ouid=115465300553836911822&rtpof=true&sd=true)
-* ## [Test Execution Log](https://docs.google.com/document/d/1meqDz_95tV37Eic7eFGu81VNDv5aZTqQ/edit?usp=sharing&ouid=115465300553836911822&rtpof=true&sd=true)   
+* ## [Test Execution Log](https://docs.google.com/document/d/1-AjKL3qju3682ql9z8-9xTPNv_gWwGSBzzIbhNDJMXU/edit?usp=sharing)   
 * ## [Traceability Matrix](https://docs.google.com/spreadsheets/d/1ItoKdBPJtcwUP1y_P8lLEj6G0u_2JpkPirtMIZlBZHk/edit?usp=sharing)
 * ## [Implanted solution](https://docs.google.com/document/d/1SzZU7PQ6MxXFWCcZJhcrt8mUHTLIgX9ckw8QJKIpQc8/edit?usp=sharing)
 * ## [Project Plan](https://docs.google.com/document/d/12HEMqK3gtP7a1ZbBv5GVEchHq3UdC9M-51CHNSJqXmI/edit?usp=sharing)   

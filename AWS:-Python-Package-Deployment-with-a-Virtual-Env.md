@@ -1,3 +1,9 @@
+_Author: Diego Alejandro Juárez Ruiz_
+
+_Created: 9/06/2022	_
+		
+_Last edited: 9/06/2022_
+
 # Deployment of packages in Python using virtual environments
 
 ## Description

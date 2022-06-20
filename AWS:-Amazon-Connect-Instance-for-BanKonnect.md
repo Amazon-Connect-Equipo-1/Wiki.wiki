@@ -61,12 +61,14 @@ More details about the disconnect and whisper flow are included in further secti
 ![3](https://user-images.githubusercontent.com/79871977/174531695-3511a873-bc83-403b-a5cb-e52c9885fe09.jpg)
 
 ### [3] BBVA Default customer queue:
-This flow contains an audio played when a customer is waiting in queue. It is called inside the “BBVA queue configurations flow****” through a “Set customer queue flow”.
+This flow contains an audio played when a customer is waiting in queue. It is called inside the “**BBVA queue configurations flow**” through a “Set customer queue flow”.
+
 ![4](https://user-images.githubusercontent.com/79871977/174531779-462ec120-f873-4ad9-b336-b871e2662a84.jpg)
 
 ### [4] BBVA Default customer whisper
 
 This flow implements an audio played to the customer while transferring to an agent.  It is called inside the “**BBVA queue configurations flow**” through a “Set whisper flow”.
+
 ![5](https://user-images.githubusercontent.com/79871977/174531877-26aeac76-2428-4b79-991a-7316e8139d8d.jpg)
 
 ### [5] BBVA On Demand Survey:
@@ -84,14 +86,20 @@ This flow is called inside the “**BBVA queue configurations flow**” through 
 ![6](https://user-images.githubusercontent.com/79871977/174532013-0dc3aef0-b307-443d-a77c-780be98fa777.jpg)
 
 ### [6] Default agent hold:
+
 Audio played for the agent when on hold.
+
 ![7](https://user-images.githubusercontent.com/79871977/174532077-c1d05e1f-ed79-491b-94ab-eab4cf9a2233.jpg)
 
 ### [7] Default agent whisper:
+
 Default whisper played to the agent.
+
 ![8](https://user-images.githubusercontent.com/79871977/174532119-ccfcd64f-0b53-4f10-a100-56ca46f78235.jpg)
 
 ### [8] Default customer hold
+
 Default audio the customer hears while on hold.
+
 ![9](https://user-images.githubusercontent.com/79871977/174532182-4b7efb82-292c-441e-b329-28bb9fc49c10.jpg)
 

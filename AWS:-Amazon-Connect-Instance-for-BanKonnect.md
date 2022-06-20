@@ -49,7 +49,9 @@ It is important to mention that the package PyMySQL was required to connect to R
 
 
 The rest of the contact flow contains the Voice ID configuration, as well as the block “Transfer to flow” which sends the customer to the “**BBVA queue configurations flow**”.
+
 ![2](https://user-images.githubusercontent.com/79871977/174531530-4402d0d6-9451-4a13-9343-73f611200a99.jpg)
+
 For more information about the Voice ID functionality please check the [following link](https://docs.google.com/document/d/10oBdtz-JU11uEcV-EFs_FJuC1x5ZW-DRLztdj-1JyIs/edit?usp=sharing)
 
 ### [2] BBVA queue configurations flow:
@@ -61,6 +63,7 @@ More details about the disconnect and whisper flow are included in further secti
 ![3](https://user-images.githubusercontent.com/79871977/174531695-3511a873-bc83-403b-a5cb-e52c9885fe09.jpg)
 
 ### [3] BBVA Default customer queue:
+
 This flow contains an audio played when a customer is waiting in queue. It is called inside the “**BBVA queue configurations flow**” through a “Set customer queue flow”.
 
 ![4](https://user-images.githubusercontent.com/79871977/174531779-462ec120-f873-4ad9-b336-b871e2662a84.jpg)
